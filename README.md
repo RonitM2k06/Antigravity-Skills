@@ -16,6 +16,13 @@ A version-controlled, production-grade library of professional Antigravity Skill
 | **Security** | [security-auditor](security-auditor/SKILL.md) | Activates elite application security engineer behavior enforcing secure-by-design and defense-in-depth principles. | Triggers when auditing security, reviewing authentication/authorization, assessing secrets management, or hardening systems. |
 | **Interface & UX** | [ui-design-master](ui-design-master/SKILL.md) | Activates elite UI/UX design behavior producing premium, accessible, and high-fidelity interfaces. | Triggers when designing UIs, component libraries, landing pages, dashboards, SaaS tools, data visualizations, or refactoring layouts. |
 | **Release Eng** | [github-release-engineer](github-release-engineer/SKILL.md) | Activates elite release engineering behavior for open-source publication and professional portfolios. | Triggers when preparing a project for GitHub publication, open-source release, portfolio presentation, or production deployment. |
+| **Languages** | [python-engineer](python-engineer/SKILL.md) | Activates elite Python behavior (uv, ruff, FastAPI, strict typing). | Triggers when writing, refactoring, or optimizing Python code. |
+| **Languages** | [typescript-engineer](typescript-engineer/SKILL.md) | Activates elite TypeScript behavior (strict types, advanced generics, no any). | Triggers when writing, configuring, or refactoring TypeScript code. |
+| **Languages** | [java-engineer](java-engineer/SKILL.md) | Activates elite Java behavior (Java 17+, Spring Boot 3, records, streams). | Triggers when writing, refactoring, or optimizing Java enterprise apps. |
+| **Languages** | [go-engineer](go-engineer/SKILL.md) | Activates elite Go behavior (idiomatic Go, concurrency, context, interfaces). | Triggers when writing, refactoring, or optimizing Go code. |
+| **Languages** | [rust-engineer](rust-engineer/SKILL.md) | Activates elite Rust behavior (ownership, lifetimes, zero-cost abstractions). | Triggers when writing, refactoring, or optimizing Rust code. |
+| **Frontend** | [react-engineer](react-engineer/SKILL.md) | Activates elite React behavior (RSC, hooks mastery, performance, composition). | Triggers when building, refactoring, or optimizing React applications. |
+| **Cloud/DevOps** | [docker-expert](docker-expert/SKILL.md) | Activates elite Docker behavior (multi-stage builds, rootless, caching). | Triggers when containerizing apps, writing Dockerfiles, or optimizing images. |
 
 ---
 
