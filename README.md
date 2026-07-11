@@ -15,6 +15,7 @@ A version-controlled, production-grade library of professional Antigravity Skill
 | **Optimization** | [performance-optimizer](performance-optimizer/SKILL.md) | Activates elite performance engineering behavior for profiling, benchmarking, and database/network tuning. | Triggers when optimizing latency, profiling CPU/memory, tuning SQL queries, load testing, or optimizing AI inference. |
 | **Security** | [security-auditor](security-auditor/SKILL.md) | Activates elite application security engineer behavior enforcing secure-by-design and defense-in-depth principles. | Triggers when auditing security, reviewing authentication/authorization, assessing secrets management, or hardening systems. |
 | **Interface & UX** | [ui-design-master](ui-design-master/SKILL.md) | Activates elite UI/UX design behavior producing premium, accessible, and high-fidelity interfaces. | Triggers when designing UIs, component libraries, landing pages, dashboards, SaaS tools, data visualizations, or refactoring layouts. |
+| **Release Eng** | [github-release-engineer](github-release-engineer/SKILL.md) | Activates elite release engineering behavior for open-source publication and professional portfolios. | Triggers when preparing a project for GitHub publication, open-source release, portfolio presentation, or production deployment. |
 
 ---
 
